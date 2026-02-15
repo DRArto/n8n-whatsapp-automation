@@ -105,7 +105,7 @@ Successfully implemented a high-performance, interactive Digital Bouquet creatio
 ## Technical Architecture
 
 ### Technology Stack
-- **Language**: Python 3.7+
+- **Language**: Python 3.8+
 - **Framework**: Jupyter Notebook
 - **Rendering**: Matplotlib (2D canvas)
 - **UI**: ipywidgets

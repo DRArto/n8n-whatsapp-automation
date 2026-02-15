@@ -3,7 +3,7 @@
 ## Installation (2 minutes)
 
 ### Step 1: Install Python
-Make sure you have Python 3.7+ installed:
+Make sure you have Python 3.8+ installed:
 ```bash
 python --version
 ```

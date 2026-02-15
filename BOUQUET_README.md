@@ -42,7 +42,7 @@ This project implements a full-featured digital bouquet creation tool that addre
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.7+
+- Python 3.8+
 - Jupyter Notebook or JupyterLab
 - Pip package manager
 

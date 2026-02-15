@@ -27,9 +27,12 @@ wheels/
 .installed.cfg
 *.egg
 
-# Exported bouquets (optional - comment out if you want to commit them)
+# Exported bouquets (user-generated)
 my_digital_bouquet.png
 bouquet_config.json
+
+# Keep demo image in repo
+!demo_bouquet.png
 
 # IDE
 .vscode/

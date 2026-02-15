@@ -5,6 +5,10 @@ Automated WhatsApp messaging workflows using n8n
 
 This repository now includes an interactive **Digital Bouquet Creator** - a high-performance web application built in Jupyter Notebook for creating beautiful digital flower arrangements.
 
+![Demo Bouquet](demo_bouquet.png)
+
+*Example of a digital bouquet created with the application*
+
 ### Quick Start
 
 1. Install dependencies:
@@ -41,6 +45,15 @@ jupyter notebook digital_bouquet.ipynb
 - `requirements.txt` - Python dependencies
 - `BOUQUET_README.md` - Detailed documentation
 - `QUICKSTART.md` - Quick start guide
+- `demo.py` - Demo script to see what's possible
+- `validate.py` - Validation script
+
+### Try the Demo
+
+To see what you can create:
+```bash
+python3 demo.py
+```
 
 ---
 

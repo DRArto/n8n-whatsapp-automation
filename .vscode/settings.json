@@ -15,13 +15,5 @@
   },
   "files.associations": {
     "*.json": "json"
-  },
-  "json.schemas": [
-    {
-      "fileMatch": [
-        "workflows/*.json"
-      ],
-      "url": "https://raw.githubusercontent.com/n8n-io/n8n/master/packages/workflow/src/Interfaces.ts"
-    }
-  ]
+  }
 }

@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start n8n",
+      "type": "shell",
+      "command": "npx n8n start",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Start n8n with tunnel",
+      "type": "shell",
+      "command": "npx n8n start --tunnel",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Export workflows",
+      "type": "shell",
+      "command": "npx n8n export:workflow --all --output=./workflows",
+      "problemMatcher": []
+    },
+    {
+      "label": "Import workflows",
+      "type": "shell",
+      "command": "npx n8n import:workflow --input=./workflows",
+      "problemMatcher": []
+    }
+  ]
+}

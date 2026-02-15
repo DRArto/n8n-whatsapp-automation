@@ -1,0 +1,27 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "files.exclude": {
+    "**/.git": true,
+    "**/node_modules": true,
+    "**/.n8n": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.n8n": true
+  },
+  "files.associations": {
+    "*.json": "json"
+  },
+  "json.schemas": [
+    {
+      "fileMatch": [
+        "workflows/*.json"
+      ],
+      "url": "https://raw.githubusercontent.com/n8n-io/n8n/master/packages/workflow/src/Interfaces.ts"
+    }
+  ]
+}

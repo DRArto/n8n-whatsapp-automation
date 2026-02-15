@@ -1,0 +1,162 @@
+{
+  "focal_flowers": [
+    {
+      "id": "rose_red",
+      "name": "Red Rose",
+      "type": "rose",
+      "color": "#DC143C",
+      "center_color": "#8B0000",
+      "petals": 8,
+      "size": 3.0
+    },
+    {
+      "id": "rose_pink",
+      "name": "Pink Rose",
+      "type": "rose",
+      "color": "#FFB6C1",
+      "center_color": "#FF69B4",
+      "petals": 8,
+      "size": 3.0
+    },
+    {
+      "id": "rose_white",
+      "name": "White Rose",
+      "type": "rose",
+      "color": "#FFFFFF",
+      "center_color": "#F5F5DC",
+      "petals": 8,
+      "size": 3.0
+    },
+    {
+      "id": "rose_yellow",
+      "name": "Yellow Rose",
+      "type": "rose",
+      "color": "#FFD700",
+      "center_color": "#FFA500",
+      "petals": 8,
+      "size": 3.0
+    },
+    {
+      "id": "tulip_red",
+      "name": "Red Tulip",
+      "type": "tulip",
+      "color": "#FF0000",
+      "center_color": "#8B0000",
+      "petals": 6,
+      "size": 2.8
+    },
+    {
+      "id": "tulip_purple",
+      "name": "Purple Tulip",
+      "type": "tulip",
+      "color": "#9370DB",
+      "center_color": "#483D8B",
+      "petals": 6,
+      "size": 2.8
+    },
+    {
+      "id": "tulip_yellow",
+      "name": "Yellow Tulip",
+      "type": "tulip",
+      "color": "#FFFF00",
+      "center_color": "#FFD700",
+      "petals": 6,
+      "size": 2.8
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "type": "sunflower",
+      "color": "#FFD700",
+      "center_color": "#8B4513",
+      "petals": 12,
+      "size": 4.0
+    },
+    {
+      "id": "daisy_white",
+      "name": "White Daisy",
+      "type": "daisy",
+      "color": "#FFFFFF",
+      "center_color": "#FFD700",
+      "petals": 10,
+      "size": 2.5
+    },
+    {
+      "id": "dahlia_purple",
+      "name": "Purple Dahlia",
+      "type": "dahlia",
+      "color": "#8B008B",
+      "center_color": "#FF1493",
+      "petals": 16,
+      "size": 3.5
+    }
+  ],
+  "filler_flowers": [
+    {
+      "id": "baby_breath",
+      "name": "Baby's Breath",
+      "type": "small",
+      "color": "#F8F8FF",
+      "center_color": "#FFFFFF",
+      "petals": 5,
+      "size": 0.8
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "type": "spike",
+      "color": "#E6E6FA",
+      "center_color": "#9370DB",
+      "petals": 4,
+      "size": 1.2
+    },
+    {
+      "id": "forget_me_not",
+      "name": "Forget-Me-Not",
+      "type": "small",
+      "color": "#87CEEB",
+      "center_color": "#FFD700",
+      "petals": 5,
+      "size": 0.7
+    },
+    {
+      "id": "wax_flower",
+      "name": "Wax Flower",
+      "type": "small",
+      "color": "#FFB6C1",
+      "center_color": "#FF69B4",
+      "petals": 5,
+      "size": 0.9
+    }
+  ],
+  "foliage": [
+    {
+      "id": "fern",
+      "name": "Fern",
+      "type": "leaf",
+      "color": "#228B22",
+      "size": 2.0
+    },
+    {
+      "id": "eucalyptus",
+      "name": "Eucalyptus",
+      "type": "leaf",
+      "color": "#8FBC8F",
+      "size": 2.5
+    },
+    {
+      "id": "ivy",
+      "name": "Ivy",
+      "type": "leaf",
+      "color": "#006400",
+      "size": 1.5
+    },
+    {
+      "id": "monstera",
+      "name": "Monstera",
+      "type": "leaf",
+      "color": "#2E8B57",
+      "size": 3.0
+    }
+  ]
+}
